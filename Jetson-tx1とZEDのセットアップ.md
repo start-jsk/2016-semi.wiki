@@ -76,6 +76,7 @@ chmod +x ZED_SDK_Linux_JTX1_*
 
 ### ros
 ```
+source /opt/ros/kinectic/setup.bash
 http://www.jetsonhacks.com/2016/10/12/robot-operating-system-ros-on-nvidia-jetson-tx1/
 $ git clone https://github.com/jetsonhacks/installROSTX1.git
 $ cd installROSTX1
