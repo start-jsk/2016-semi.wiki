@@ -102,7 +102,7 @@ catkin init
 catkin config --cmake-args -DCMAKE_BUILD_TYPE=Release
 catkin config --cmake-args -DCUDA_USE_STATIC_CUDA_RUNTIME=OFF
 catkin build
-echo 'source $HOME/ros/indigo/devel/setup.bash' >> ~/.bashrc
+echo 'source $HOME/ros/kinetic/devel/setup.bash' >> ~/.bashrc
 exec -l $SHELL
 ```
 
