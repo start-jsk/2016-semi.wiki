@@ -4,9 +4,5 @@
 07 ....  
 のところを書けばよい。(手を振るモーション)
 
-![aa](https://drive.google.com/open?id=0B4XnBtMUOAw4STEySWowZnN3TUE)
+![](![h2h-display-when-sending-motion3](https://cloud.githubusercontent.com/assets/6872136/20960624/b52bceb6-bca4-11e6-8a53-fd00b12d0045.png))
 
-
-![](https://drive.google.com/open?id=0B4XnBtMUOAw4STEySWowZnN3TUE)
-![](https://drive.google.com/drive/folders/0B4XnBtMUOAw4UGpTYUhSZzNQbTA)
-![](file:///home/asano/Desktop/h2h-display-when-sending-motion3.png)
