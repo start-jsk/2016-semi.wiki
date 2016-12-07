@@ -4,3 +4,4 @@
 07 ....  
 のところを書けばよい。(手を振るモーション)
 
+![](file:///home/asano/Desktop/h2h-display-when-sending-motion3.png)
