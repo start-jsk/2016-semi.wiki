@@ -5,7 +5,7 @@ Jetpack: jetsonへの焼き込み、ubuntuのクリーンインストールな�
 - nvidiaのアカウントを作る
 - jetpack 2.3をダウンロード
 
-jetsonとホストPCを同じようネットワークにつないで、
+jetsonとホストPCを同じネットワークにつないで、
 ```
  $ ./JetPack-L4T-2.3-linux-x64.run
 ``` 
