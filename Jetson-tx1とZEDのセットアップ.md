@@ -34,21 +34,24 @@ jetsonとホストPCを同じネットワークにつないで、
 6. USB経由でのjetsonへの焼き込みを促される.
 ![jetson-intall-7](https://cloud.githubusercontent.com/assets/6872136/21165923/a3da3fbc-c1e5-11e6-9cee-61c1ee072df4.png)
 
-## USB経由でJetsonへ焼きこむ
-- USB recoveryモードのやり方
-(ホストPCで)  
-上のUSB force recoveryなんちゃらとかと黒いターミナルで表示されたら、ホストPCとjetsonをUSBで接続する  
+7. USB recoveryモードのやり方
+  - (ホストPCで) 
+    - 上のUSB force recoveryなんちゃらとかと黒いターミナルで表示されたら、ホストPCとjetsonをUSBで接続する  
 
-(jetson TX1で.評価ボードでもキャリアボードでもよい)  
-強制終了  
-スイッチオン  
-RECを押しながら、RESを一度押す(押して離す)、RECを離す。  
+  - (jetson TX1で.評価ボードでもキャリアボードでもよい)   
+    - 強制終了  
+    - スイッチオン  
+    - RECを押しながら、RESを一度押す(押して離す)、RECを離す。  
 
-(ホストPCで)  
-lsusbで Nvidia corpを確認。  
-ターミナルでエンター。  
-nautilusが立ち上がった後に、黒いターミナルでもう一度enter.
-jetson tx1のロム焼きこみ(usb経由)、ethでダウンロードが始まる。(つまりクリーンインストールされる。ubuntu 16.04が入る)
+  - (ホストPCで)  
+    - lsusbで Nvidia corpを確認。  
+    - ターミナルでエンター。  
+    - nautilusが立ち上がった後に、黒いターミナルでもう一度enter.
+    - jetson tx1のロム焼きこみ(usb経由)、ethでダウンロードが始まる。(つまりクリーンインストールされる。ubuntu 16.04が入る)
+
+8. インストール完了   
+![jetson-install-8](https://cloud.githubusercontent.com/assets/6872136/21166314/18fd8388-c1e8-11e6-981c-62acfb7e6257.png)
+
 
 ## ubuntu(16.04 64bit) のセットアップ
 インストール直後 空き 8.0GB  
