@@ -11,17 +11,35 @@ jetsonとホストPCを同じネットワークにつないで、
 ``` 
 を実行.
 
-インストールするパッケージを選ぶところになったら、以下は、no actionにする(インストールしない)
-- vision works
-- multimedia API package
-- perfkit
-- compile CUDA samples
+## インストーラ
+1. Jetson Tx1を選ぶ
+![jetson-install-1](https://cloud.githubusercontent.com/assets/6872136/21165917/a3bb0d4a-c1e5-11e6-9644-eb174abbc437.png)
 
-## USB recoveryモードのやり方
+2. インストールするパッケージを選ぶところになったら、以下は、no actionにする(インストールしない)
+  - vision works
+  - multimedia API package
+  - perfkit
+  - compile CUDA samples
+![jetson-install-2](https://cloud.githubusercontent.com/assets/6872136/21165918/a3bb4044-c1e5-11e6-87cc-cc31e2988c7e.png)
+
+3. acceptする  
+![jetson-install-3](https://cloud.githubusercontent.com/assets/6872136/21165920/a3bcfcb8-c1e5-11e6-8a1d-cb75f752bc9d.png)
+
+4. host PCへのインストールが始まる  
+![jetson-install-4](https://cloud.githubusercontent.com/assets/6872136/21165919/a3bcb3b6-c1e5-11e6-9828-8c60a3cf529c.png)
+
+5. ネットワーク構成を選択する  
+![jetson-intall-6](https://cloud.githubusercontent.com/assets/6872136/21165922/a3c0b2cc-c1e5-11e6-999d-511bba98cfa0.png)
+
+6. USB経由でのjetsonへの焼き込みを促される.
+![jetson-intall-7](https://cloud.githubusercontent.com/assets/6872136/21165923/a3da3fbc-c1e5-11e6-9cee-61c1ee072df4.png)
+
+## USB経由でJetsonへ焼きこむ
+- USB recoveryモードのやり方
 (ホストPCで)  
-USB force recoveryなんちゃらとかと黒いターミナルで表示されたら、ホストPCとjetsonをUSBで接続する
+上のUSB force recoveryなんちゃらとかと黒いターミナルで表示されたら、ホストPCとjetsonをUSBで接続する  
 
-(jetson TX1で)  
+(jetson TX1で.評価ボードでもキャリアボードでもよい)  
 強制終了  
 スイッチオン  
 RECを押しながら、RESを一度押す(押して離す)、RECを離す。  
@@ -29,6 +47,7 @@ RECを押しながら、RESを一度押す(押して離す)、RECを離す。
 (ホストPCで)  
 lsusbで Nvidia corpを確認。  
 ターミナルでエンター。  
+nautilusが立ち上がった後に、黒いターミナルでもう一度enter.
 jetson tx1のロム焼きこみ(usb経由)、ethでダウンロードが始まる。(つまりクリーンインストールされる。ubuntu 16.04が入る)
 
 ## ubuntu(16.04 64bit) のセットアップ
