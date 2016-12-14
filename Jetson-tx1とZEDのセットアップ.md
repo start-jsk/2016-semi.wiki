@@ -76,7 +76,7 @@ sudo apt-get install cmake
 ```
 cd
 # git clone https://github.com/dusty-nv/jetson-inference
-git clone https://github.com/fsgai/jetson-inference
+git clone https://github.com/fsugai/jetson-inference
 mkdir jetson-inference/build
 cd jetson-inference/build
 cmake ../
