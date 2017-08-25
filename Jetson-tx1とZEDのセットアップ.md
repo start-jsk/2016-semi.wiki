@@ -57,12 +57,6 @@ jetsonとホストPCを同じネットワークにつないで、
 インストール直後 空き 8.0GB  
 インストール後jetson側でのインストール処理後空き 4.9GB  
 
-[](
-[default gateway変更]
-sudo add -net 0.0.0.0 gw phaser
-sudo del -net 0.0.0.0 gw jskfw
-)
-
 ### firefox
 ```
 sudo apt-get install firefox
