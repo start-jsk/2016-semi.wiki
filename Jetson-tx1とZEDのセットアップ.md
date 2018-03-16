@@ -3,16 +3,19 @@ Jetpack: jetsonへの焼き込み、ubuntuのクリーンインストールな�
 
 (ホストマシンで)
 - nvidiaのアカウントを作る
-- jetpack 2.3をダウンロード
+- jetpack 2.3をダウンロード(tx2の場合は，jetpack3.2)
 
 jetsonとホストPCを同じネットワークにつないで、
 ```
+(tx1の場合)
  $ ./JetPack-L4T-2.3-linux-x64.run
+(tx2の場合) 
+ $ ./JetPack-L4T-3.2-linux-x64_b196
 ``` 
 を実行.
 
 ## インストーラ
-1. Jetson Tx1を選ぶ
+1. Jetson Tx1(Tx2)を選ぶ
 ![jetson-install-1](https://cloud.githubusercontent.com/assets/6872136/21165917/a3bb0d4a-c1e5-11e6-9644-eb174abbc437.png)
 
 2. インストールするパッケージを選ぶところになったら、以下は、no actionにする(インストールしない)
